@@ -11,7 +11,7 @@
 
 ## 🎯 Vue d'ensemble
 
-**AeroPredict Pro** est une solution complète de Machine Learning pour prédire le Remaining Useful Life (RUL) des moteurs turbofan. Le système analyse les données de capteurs en temps réel pour permettre une maintenance prédictive optimisée.
+**AeroPredict Pro** est un projet de recherche en IA et data science que j'ai développé de A à Z. Il prédit le Remaining Useful Life (RUL) des moteurs turbofan en combinant feature engineering sophistiqué, 3 modèles ML performants (R² = 0.920) et une interface interactive. Une démonstration concrète de mon intérêt pour transformer les données brutes en solutions métier.
 
 ### Cas d'usage business
 - ✅ Prévention des pannes moteur
